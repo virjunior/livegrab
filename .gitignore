@@ -1,0 +1,17 @@
+# Builds (saem do gerar_exe.bat; o .exe vai como Release, nao no codigo)
+LiveGrab/
+YouTube Downloader/
+build/
+dist/
+*.spec
+
+# Versao antiga, substituida pelo livegrab.py
+youtube_downloader.py
+
+# Anotacoes de trabalho, ficam so no PC
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
